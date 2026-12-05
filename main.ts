@@ -10,7 +10,7 @@
 // Deterministic by construction: no clock, no randomness, insertion-ordered maps
 // fed by the batch stream only.
 
-import { LAMPORTS_PER_SOL, runBot, type Batch, type BotState, type OrderInput } from './vendor-makefun-bot.ts';
+import { LAMPORTS_PER_SOL, runBot, type Batch, type BotState, type OrderInput } from './vendor/makefun-bot.ts';
 
 const SOL = Number(LAMPORTS_PER_SOL);
 
